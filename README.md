@@ -85,6 +85,8 @@
       </p>
       <p>
         <a href="https://github.com/PhantasWeng/copy-jira-issue-id">Repo</a>
+        |
+        <a href="https://chromewebstore.google.com/detail/copy-jira-issue-id/pkhafgkgndfilihcamjpnchfclnbjknb?hl=zh-TW">Chrome Web Store</a>
       </p>
       <p>
         <img alt="Stars" src="https://img.shields.io/github/stars/PhantasWeng/copy-jira-issue-id?style=flat&label=stars" />
