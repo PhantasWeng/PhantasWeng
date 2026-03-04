@@ -1,27 +1,122 @@
-![github-stats](https://github-readme-stats.vercel.app/api?username=PhantasWeng&show_icons=true&hide_border=true&border_radius=12&count_private=true&include_all_commits=true&title_color=F29D38&text_color=F8F8F2&icon_color=FAED88&bg_color=1D1D1D)
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=header&text=Phantas%20Weng&fontSize=42&fontAlignY=35" />
+</p>
 
-<!-- <div style="background: black; padding:8px; width: 100%;dcolor: white;">
-  <div style="display: flex;align-items: center;justify-content: space-between;">
-    <div style="display: flex;align-items: center;">
-      <span style="color: white; font-size:20px; font-weight:bold;">Phantas</span>
-      <span style="color: black; font-weight: bold; padding:2px 4px;  margin-left: 4px; background: #F29D38;border-radius:4px;">Weng</span>
-      <div style="margin-left: 8px;display: inline-block; border-radius:3px 0 0 3px;background: #fff;color:#ddd;padding:4px 8px;font-size:12px;min-width:200px;">SEARCH</div>
-      <div style="background: #F29D38; border-radius: 0 3px 3px 0;padding:1px 8px;"><div style="transform: rotate(100deg); color: #333;">☌</div></div>
-    </div>
-    <div style="display: flex;">
-      <div style="color:white;font-weight:bold; font-size:14px;padding:4px; background: #302F2F;border-radius:4px;">GitHub</div>
-      <div style="display:flex; align-items: center;color:black;font-weight:bold; font-size:12px;padding:4px 8px; background: #F29D38;border-radius:4px;">
-      <div style="display:inline-block; margin-right:4px;">✚ </div>
-      <div style="display:inline-block;">CONTACT</div>
-      </div>
-    </div>
-  </div>
-  </div>
-</div> -->
-[<img src="https://raw.githubusercontent.com/PhantasWeng/PhantasWeng/master/assets/readme.jpg" style="width: 100%;"/>](https://raw.githubusercontent.com/PhantasWeng/PhantasWeng/master/assets/readme.jpg)
+<p align="center">
+  <samp>
+    👋 Hi — I’m <b>Phantas</b>, a builder in Taiwan 🇹🇼 <br/>
+    I ship practical tools that remove friction: PR writing, deployment visibility, workflow glue, and smart-home integrations.
+  </samp>
+</p>
 
-<!-- ![](https://github-readme-stats.vercel.app/api/pin/?username=PhantasWeng&repo=panasonic_smart_app)
-![](https://github-readme-stats.vercel.app/api/pin/?username=PhantasWeng&repo=vue-echo)
-![](https://github-readme-stats.vercel.app/api/pin/?username=PhantasWeng&repo=onDuty.js)
-![](https://github-readme-stats.vercel.app/api/pin/?username=PhantasWeng&repo=coronavirus-daily-dashboard)
- -->
+<p align="center">
+  <a href="https://i.am.phant.as/"><img alt="Website" src="https://img.shields.io/badge/Website-i.am.phant.as-111?style=for-the-badge" /></a>
+  <a href="https://github.com/PhantasWeng"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-PhantasWeng-111?style=for-the-badge&logo=github" /></a>
+  <img alt="Location" src="https://img.shields.io/badge/Taiwan-🇹🇼-111?style=for-the-badge" />
+</p>
+
+<p align="center">
+  <img alt="Visitors" src="https://komarev.com/ghpvc/?username=PhantasWeng&style=for-the-badge&color=111111" />
+</p>
+
+---
+
+## ✨ About me
+
+- ⚡ **Dev productivity** — tools that make PR/review/release flow less painful  
+- ☁️ **Cloud signals** — glanceable deployment visibility (AWS)  
+- 🧩 **Workflow glue** — small utilities that connect systems without drama  
+- 🏠 **Home automation** — integrations that make devices actually usable  
+
+> I like “small tools with big daily impact”. Ship fast, iterate faster.
+
+---
+
+## 🚀 Featured
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🪄 PR Commentor</h3>
+      <p>
+        AI-assisted PR titles & descriptions generated from commits/diffs — using your own OpenAI/Claude API key.
+      </p>
+      <p>
+        <a href="https://github.com/PhantasWeng/pr-commentor">Repo</a> •
+        <a href="https://chromewebstore.google.com/detail/pr-commentor/oeeinalbokfbkelchgmkpabjohggnppl">Chrome Web Store</a>
+      </p>
+      <p>
+        <img alt="Stars" src="https://img.shields.io/github/stars/PhantasWeng/pr-commentor?style=flat&label=stars" />
+        <img alt="Last Commit" src="https://img.shields.io/github/last-commit/PhantasWeng/pr-commentor?style=flat" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎛️ Stream Deck AWS Monitor</h3>
+      <p>
+        Glanceable deployment visibility on Stream Deck (e.g. CodePipeline).
+      </p>
+      <p>
+        <a href="https://github.com/PhantasWeng/streamdeck-aws-monitor">Repo</a>
+      </p>
+      <p>
+        <img alt="Stars" src="https://img.shields.io/github/stars/PhantasWeng/streamdeck-aws-monitor?style=flat&label=stars" />
+        <img alt="Last Commit" src="https://img.shields.io/github/last-commit/PhantasWeng/streamdeck-aws-monitor?style=flat" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏠 Panasonic Smart App (Home Assistant)</h3>
+      <p>
+        Home Assistant integration work for Panasonic Smart App devices.
+      </p>
+      <p>
+        <a href="https://github.com/PhantasWeng/panasonic_smart_app">Repo</a>
+      </p>
+      <p>
+        <img alt="Stars" src="https://img.shields.io/github/stars/PhantasWeng/panasonic_smart_app?style=flat&label=stars" />
+        <img alt="Last Commit" src="https://img.shields.io/github/last-commit/PhantasWeng/panasonic_smart_app?style=flat" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧷 Copy Jira Issue ID</h3>
+      <p>
+        A tiny tool… that quietly saves you from 50 tiny annoyances a day.
+      </p>
+      <p>
+        <a href="https://github.com/PhantasWeng/copy-jira-issue-id">Repo</a>
+      </p>
+      <p>
+        <img alt="Stars" src="https://img.shields.io/github/stars/PhantasWeng/copy-jira-issue-id?style=flat&label=stars" />
+        <img alt="Last Commit" src="https://img.shields.io/github/last-commit/PhantasWeng/copy-jira-issue-id?style=flat" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🧩 Tech Stack
+
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-111?style=for-the-badge&logo=typescript" />
+  <img src="https://img.shields.io/badge/JavaScript-111?style=for-the-badge&logo=javascript" />
+  <img src="https://img.shields.io/badge/Node.js-111?style=for-the-badge&logo=node.js" />
+  <img src="https://img.shields.io/badge/AWS-111?style=for-the-badge&logo=amazonaws" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-111?style=for-the-badge&logo=githubactions" />
+  <img src="https://img.shields.io/badge/Chrome%20Extensions-111?style=for-the-badge&logo=googlechrome" />
+</p>
+
+---
+
+## 🔥 Now
+
+- 🧪 AI-assisted workflows around code review & PR hygiene  
+- 📡 Making “status & signals” visible without opening dashboards  
+- 🧰 Tiny automation utilities that fit into daily routines  
+
+---
+
+## 🤝 Let’s connect
+
+If you’re into dev tools, automation, or building products that remove friction — feel free to open an issue or start a discussion 🙌
