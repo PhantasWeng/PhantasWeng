@@ -1,7 +1,7 @@
-<a href="https://i.am.phant.as/"><img alt="Phantas Weng — Product Owner &amp; Engineer at OwlTing" src="./assets/header.png" width="100%" /></a>
+<a href="https://i.am.phant.as/?utm_source=github&amp;utm_medium=social&amp;utm_campaign=profile"><img alt="Phantas Weng — Product Owner &amp; Engineer at OwlTing" src="./assets/header.png" width="100%" /></a>
 
 <p>
-  <a href="https://i.am.phant.as/"><img alt="Website" src="https://img.shields.io/badge/i.am.phant.as-1F6F78?style=flat-square&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://i.am.phant.as/?utm_source=github&amp;utm_medium=social&amp;utm_campaign=profile"><img alt="Website" src="https://img.shields.io/badge/i.am.phant.as-1F6F78?style=flat-square&logo=googlechrome&logoColor=white" /></a>
   <a href="https://tw.linkedin.com/in/phantas"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-phantas-1F6F78?style=flat-square&logo=linkedin&logoColor=white" /></a>
   <img alt="Based in Taipei, Taiwan" src="https://img.shields.io/badge/Based_in-Taipei,_Taiwan-43ABAB?style=flat-square" />
 </p>
@@ -14,11 +14,11 @@ Before payments, I worked as a web designer, design director and front-end engin
 
 ### See it on my site
 
-<a href="https://i.am.phant.as/"><img alt="i.am.phant.as: the hero with a particle portrait, and the globe of payment routes from Taipei" src="./assets/site.png" width="100%" /></a>
+<a href="https://i.am.phant.as/?utm_source=github&amp;utm_medium=social&amp;utm_campaign=profile"><img alt="i.am.phant.as: the hero with a particle portrait, and the globe of payment routes from Taipei" src="./assets/site.png" width="100%" /></a>
 
-More on **[i.am.phant.as](https://i.am.phant.as/)**: the seven products I've worked on at OwlTing, case studies on OwlPay Harbor and Harbor Express, products built for AI agents, OwlNest and OwlJourney, and my developer tools, plus my experience and side projects.
+More on **[i.am.phant.as](https://i.am.phant.as/?utm_source=github&utm_medium=social&utm_campaign=profile)**: the seven products I've worked on at OwlTing, case studies on OwlPay Harbor and Harbor Express, products built for AI agents, OwlNest and OwlJourney, and my developer tools, plus my experience and side projects.
 
-<p><a href="https://i.am.phant.as/"><img alt="Visit i.am.phant.as" src="https://img.shields.io/badge/Visit_i.am.phant.as_→-1F6F78?style=for-the-badge" /></a></p>
+<p><a href="https://i.am.phant.as/?utm_source=github&amp;utm_medium=social&amp;utm_campaign=profile"><img alt="Visit i.am.phant.as" src="https://img.shields.io/badge/Visit_i.am.phant.as_→-1F6F78?style=for-the-badge" /></a></p>
 
 ---
 
@@ -106,4 +106,4 @@ Side projects that start as fixes for my own daily friction, and end up used by 
 
 ### Get in touch
 
-Open to conversations about payments, product leadership and developer tooling. More on [i.am.phant.as](https://i.am.phant.as/); the best way to reach me is [LinkedIn](https://tw.linkedin.com/in/phantas).
+Open to conversations about payments, product leadership and developer tooling. More on [i.am.phant.as](https://i.am.phant.as/?utm_source=github&utm_medium=social&utm_campaign=profile); the best way to reach me is [LinkedIn](https://tw.linkedin.com/in/phantas).
