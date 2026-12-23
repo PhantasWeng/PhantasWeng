@@ -1,124 +1,112 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=header&text=Phantas%20Weng&fontSize=42&fontAlignY=35" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+  <img alt="Phantas Weng — Product Owner, OwlPay Harbor at OwlTing Group" src="./assets/header-light.svg" width="100%" />
+</picture>
+
+<p>
+  <a href="https://tw.linkedin.com/in/phantas"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-phantas-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="https://i.am.phant.as/"><img alt="Website" src="https://img.shields.io/badge/Website-i.am.phant.as-24292f?style=flat-square" /></a>
+  <img alt="Location" src="https://img.shields.io/badge/Based_in-Taipei,_Taiwan-24292f?style=flat-square" />
 </p>
 
-<p align="center">
-  <samp>
-    👋 Hi — I’m <b>Phantas</b>, a builder in Taiwan 🇹🇼 <br/>
-    I ship practical tools that remove friction: PR writing, deployment visibility, workflow glue, and smart-home integrations.
-  </samp>
-</p>
+I'm a **Product Owner who still writes code**. My career started in web and UX design, moved through front-end engineering and design leadership, and for the past eight years I've been at **OwlTing Group**, taking products from discovery and roadmap through to production releases.
 
-<p align="center">
-  <a href="https://i.am.phant.as/"><img alt="Website" src="https://img.shields.io/badge/Website-i.am.phant.as-111?style=for-the-badge" /></a>
-  <a href="https://github.com/PhantasWeng"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-PhantasWeng-111?style=for-the-badge&logo=github" /></a>
-  <img alt="Location" src="https://img.shields.io/badge/Taiwan-🇹🇼-111?style=for-the-badge" />
-</p>
-
-<p align="center">
-  <img alt="Visitors" src="https://komarev.com/ghpvc/?username=PhantasWeng&style=for-the-badge&color=111111" />
-</p>
+Today I own **OwlPay Harbor**, OwlTing's stablecoin payment infrastructure that bridges fiat and stablecoins for cross-border payments. My work sits where business, compliance and engineering meet: turning regulated money movement into APIs and products that partners and end users can rely on.
 
 ---
 
-## ✨ About me
-
-- ⚡ **Dev productivity** — tools that make PR/review/release flow less painful  
-- ☁️ **Cloud signals** — glanceable deployment visibility (AWS)  
-- 🧩 **Workflow glue** — small utilities that connect systems without drama  
-- 🏠 **Home automation** — integrations that make devices actually usable  
-
-> I like “small tools with big daily impact”. Ship fast, iterate faster.
-
----
-
-## 🚀 Featured
+### What I bring
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🪄 PR Commentor</h3>
-      <p>
-        AI-assisted PR titles & descriptions generated from commits/diffs — using your own OpenAI/Claude API key.
-      </p>
-      <p>
-        <a href="https://github.com/PhantasWeng/pr-commentor">Repo</a> •
-        <a href="https://chromewebstore.google.com/detail/pr-commentor/oeeinalbokfbkelchgmkpabjohggnppl">Chrome Web Store</a>
-      </p>
-      <p>
-        <img alt="Stars" src="https://img.shields.io/github/stars/PhantasWeng/pr-commentor?style=flat&label=stars" />
-        <img alt="Last Commit" src="https://img.shields.io/github/last-commit/PhantasWeng/pr-commentor?style=flat" />
-      </p>
+    <td width="33%" valign="top">
+      <b>Product strategy</b><br/><br/>
+      Roadmaps and prioritisation<br/>
+      Requirements &amp; API specs<br/>
+      Partner and stakeholder alignment<br/>
+      Launch, metrics, iteration
     </td>
-    <td width="50%" valign="top">
-      <h3>🎛️ Stream Deck AWS Monitor</h3>
-      <p>
-        Glanceable deployment visibility on Stream Deck (e.g. CodePipeline).
-      </p>
-      <p>
-        <a href="https://github.com/PhantasWeng/streamdeck-aws-monitor">Repo</a>
-      </p>
-      <p>
-        <img alt="Stars" src="https://img.shields.io/github/stars/PhantasWeng/streamdeck-aws-monitor?style=flat&label=stars" />
-        <img alt="Last Commit" src="https://img.shields.io/github/last-commit/PhantasWeng/streamdeck-aws-monitor?style=flat" />
-      </p>
+    <td width="33%" valign="top">
+      <b>Engineering</b><br/><br/>
+      Full-stack TypeScript / JavaScript<br/>
+      Vue, Node.js, Python<br/>
+      AWS and CI/CD pipelines<br/>
+      Internal tooling &amp; automation
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏠 Panasonic Smart App (Home Assistant)</h3>
-      <p>
-        Home Assistant integration work for Panasonic Smart App devices.
-      </p>
-      <p>
-        <a href="https://github.com/PhantasWeng/panasonic_smart_app">Repo</a>
-      </p>
-      <p>
-        <img alt="Stars" src="https://img.shields.io/github/stars/PhantasWeng/panasonic_smart_app?style=flat&label=stars" />
-        <img alt="Last Commit" src="https://img.shields.io/github/last-commit/PhantasWeng/panasonic_smart_app?style=flat" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧷 Copy Jira Issue ID</h3>
-      <p>
-        A tiny tool… that quietly saves you from 50 tiny annoyances a day.
-      </p>
-      <p>
-        <a href="https://github.com/PhantasWeng/copy-jira-issue-id">Repo</a>
-        |
-        <a href="https://chromewebstore.google.com/detail/copy-jira-issue-id/pkhafgkgndfilihcamjpnchfclnbjknb?hl=zh-TW">Chrome Web Store</a>
-      </p>
-      <p>
-        <img alt="Stars" src="https://img.shields.io/github/stars/PhantasWeng/copy-jira-issue-id?style=flat&label=stars" />
-        <img alt="Last Commit" src="https://img.shields.io/github/last-commit/PhantasWeng/copy-jira-issue-id?style=flat" />
-      </p>
+    <td width="33%" valign="top">
+      <b>Design &amp; UX</b><br/><br/>
+      User research and flows<br/>
+      Design systems &amp; UI kits<br/>
+      Prototyping<br/>
+      Visual and brand design
     </td>
   </tr>
 </table>
 
 ---
 
-## 🧩 Tech Stack
+### Experience
+
+**Product Owner, OwlPay Harbor** · OwlTing Group · *May 2018 – Present*  
+Leads product across OwlTing's hospitality, travel and payments lines, now focused on cross-border payments.
+
+| Product | Domain |
+| :-- | :-- |
+| **Harbor Express** | Consumer app: send USDC from your own wallet to a bank account in 80+ countries, or buy USDC with US dollars |
+| **OwlPay Harbor** | Stablecoin payment infrastructure: stablecoin and fiat conversion via API, with Visa Direct, ACH, wire, card and cash rails |
+| **OwlPay AML** | Internal compliance platform: shared KYC, KYB and AML checks for every product in the group |
+| **OwlPay Payment** | Cross-border fiat payments with local payout in 41 currencies and real-time FX |
+| **OwlJourney** | Accommodation booking platform for Taiwan's guesthouses and boutique stays |
+| **OwlNest** | Blockchain-based hospitality suite: booking engine, property management and channel manager |
+
+**UX Designer / R&D Assistant Manager / F2E Engineer** · 4Gamers Entertainment · *Feb 2017 – Apr 2018*  
+Led the official site redesign: information architecture, design guideline and UI kit, and the Vue.js front end.
+
+**Product Owner** · BountyHunter (獎金獵人) · *Jan 2016 – Jan 2017*  
+Researched and defined product direction for a global competition platform; developed product features.
+
+**Design Director** · BountyHunter (獎金獵人) · *Jun 2015 – Jan 2017*  
+UI and visual identity design, key visuals for events, AngularJS front end.
+
+**Web and Graphic Designer** · Icicle Group · *Aug 2013 – Jun 2015*  
+Event and official website development, ad design and brand packaging.
+
+<sub>B.A., Information and Communication, Tamkang University</sub>
+
+---
+
+### Selected open source
+
+Side projects that start as fixes for my own daily friction, and end up used by others.
+
+| Project | What it does | Stack |
+| :-- | :-- | :-- |
+| [**panasonic_smart_app**](https://github.com/PhantasWeng/panasonic_smart_app) | Home Assistant integration for Panasonic Smart App devices | Python |
+| [**pr-commentor**](https://github.com/PhantasWeng/pr-commentor) | AI-written PR titles and summaries inside GitHub, using your own Claude or OpenAI key · [Chrome Web Store](https://chromewebstore.google.com/detail/pr-commentor/oeeinalbokfbkelchgmkpabjohggnppl) | TypeScript |
+| [**streamdeck-aws-monitor**](https://github.com/PhantasWeng/streamdeck-aws-monitor) | AWS CodePipeline status at a glance on Stream Deck | TypeScript |
+| [**streamdeck-openstack**](https://github.com/PhantasWeng/streamdeck-openstack) | Monitor and power-control OpenStack instances from Stream Deck | TypeScript |
+| [**copy-jira-issue-id**](https://github.com/PhantasWeng/copy-jira-issue-id) | Copy a Jira issue ID in one click · [Chrome Web Store](https://chromewebstore.google.com/detail/copy-jira-issue-id/pkhafgkgndfilihcamjpnchfclnbjknb) | JavaScript |
+| [**cookie-token-retriver**](https://github.com/PhantasWeng/cookie-token-retriver) | List a site's cookies and copy a token in one click | JavaScript |
+
+---
+
+### Toolkit
 
 <p>
-  <img src="https://img.shields.io/badge/TypeScript-111?style=for-the-badge&logo=typescript" />
-  <img src="https://img.shields.io/badge/JavaScript-111?style=for-the-badge&logo=javascript" />
-  <img src="https://img.shields.io/badge/Node.js-111?style=for-the-badge&logo=node.js" />
-  <img src="https://img.shields.io/badge/AWS-111?style=for-the-badge&logo=amazonaws" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-111?style=for-the-badge&logo=githubactions" />
-  <img src="https://img.shields.io/badge/Chrome%20Extensions-111?style=for-the-badge&logo=googlechrome" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img alt="Vue.js" src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" />
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" />
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+  <img alt="Figma" src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" />
+  <img alt="Jira" src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" />
 </p>
 
 ---
 
-## 🔥 Now
+### Get in touch
 
-- 🧪 AI-assisted workflows around code review & PR hygiene  
-- 📡 Making “status & signals” visible without opening dashboards  
-- 🧰 Tiny automation utilities that fit into daily routines  
-
----
-
-## 🤝 Let’s connect
-
-If you’re into dev tools, automation, or building products that remove friction — feel free to open an issue or start a discussion 🙌
+Open to conversations about payments, product leadership and developer tooling. The best way to reach me is [LinkedIn](https://tw.linkedin.com/in/phantas).
