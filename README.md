@@ -37,7 +37,7 @@ Country rules, payment providers and sales channels sit in interchangeable adapt
 <sub>Payouts via Visa Direct, ACH, wire, card and cash to close to 70 countries.</sub>
 
 **Products agents can use**  
-I design products to be used by AI agents as well as by people. Capabilities are exposed as narrow MCP tools, business rules are written as skills the agent reads before it acts, and access is scoped, read-only where possible, and audited.  
+An agent that can call an API still cannot use a product until it knows the rules the team works by. I design both halves: the tools that give agents access to a product, and the skills that teach them how to use it correctly, with a person confirming anything that moves money.  
 <sub>The [OwlPay Wallet Pro CLI](https://www.owlting.com/owlp-cli/) is agent-first, and an internal assistant answers colleagues' questions from production systems.</sub>
 
 ---
