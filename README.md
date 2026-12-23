@@ -16,7 +16,7 @@ Before payments, I worked as a web designer, design director and front-end engin
 
 <a href="https://i.am.phant.as/"><img alt="i.am.phant.as: the hero with a particle portrait, and the globe of payment routes from Taipei" src="./assets/site.png" width="100%" /></a>
 
-The full story lives on **[i.am.phant.as](https://i.am.phant.as/)**: a particle portrait that turns to follow your cursor, a globe of payment routes leaving Taipei, the seven products I've worked on at OwlTing, and case studies on how the work was done. Designed and built by me.
+More on **[i.am.phant.as](https://i.am.phant.as/)**: the seven products I've worked on at OwlTing, case studies on OwlPay Harbor and Harbor Express, OwlNest and OwlJourney, and my developer tools, plus my experience and side projects.
 
 <p><a href="https://i.am.phant.as/"><img alt="Visit i.am.phant.as" src="https://img.shields.io/badge/Visit_i.am.phant.as_→-1F6F78?style=for-the-badge" /></a></p>
 
