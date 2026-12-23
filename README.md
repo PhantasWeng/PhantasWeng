@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-  <img alt="Phantas Weng — Product Owner, OwlPay Harbor at OwlTing Group" src="./assets/header-light.svg" width="100%" />
+  <img alt="Phantas Weng — Product Owner &amp; Engineer, OwlPay Harbor at OwlTing Group" src="./assets/header-light.svg" width="100%" />
 </picture>
 
 <p>
@@ -9,9 +9,9 @@
   <img alt="Location" src="https://img.shields.io/badge/Based_in-Taipei,_Taiwan-24292f?style=flat-square" />
 </p>
 
-I'm a **Product Owner who still writes code**. My career started in web and UX design, moved through front-end engineering and design leadership, and for the past eight years I've been at **OwlTing Group**, taking products from discovery and roadmap through to production releases.
+I'm a **Product Owner and Engineer**. My career started in web and UX design, moved through front-end engineering and design leadership, and for the past eight years I've been at **OwlTing Group**, taking products from discovery and roadmap through to production releases.
 
-Today I own **OwlPay Harbor**, OwlTing's stablecoin payment infrastructure that bridges fiat and stablecoins for cross-border payments. My work sits where business, compliance and engineering meet: turning regulated money movement into APIs and products that partners and end users can rely on.
+Today I lead **OwlPay Harbor**, OwlTing's stablecoin payment infrastructure that bridges fiat and stablecoins for cross-border payments. I set the product direction across business, compliance and engineering, assign the work across the engineering team, and write code alongside them, turning regulated money movement into APIs and products that partners and end users can rely on.
 
 ---
 
@@ -47,7 +47,7 @@ Today I own **OwlPay Harbor**, OwlTing's stablecoin payment infrastructure that 
 
 ### Experience
 
-**Product Owner, OwlPay Harbor** · OwlTing Group · *May 2018 – Present*  
+**Product Owner & Engineer, OwlPay Harbor** · OwlTing Group · *May 2018 – Present*  
 Leads product across OwlTing's hospitality, travel and payments lines, now focused on cross-border payments.
 
 | Product | Domain |
