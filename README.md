@@ -6,9 +6,19 @@
   <img alt="Based in Taipei, Taiwan" src="https://img.shields.io/badge/Based_in-Taipei,_Taiwan-43ABAB?style=flat-square" />
 </p>
 
-Product owner at [OwlTing](https://www.owlting.com/) in Taipei, leading **OwlPay Harbor** and **Harbor Express** across product direction and engineering. In 2026, Harbor's monthly payment volume grew roughly tenfold within six months. I define the product, lead its delivery, and contribute directly to the codebase, from the API to the client applications.
+Product owner at [OwlTing](https://www.owlting.com/) in Taipei, leading [**OwlPay Harbor**](https://www.owlting.com/owlpay/harbor) and [**Harbor Express**](https://harbor-express.owlpay.com/) across product direction and engineering. In 2026, Harbor's monthly payment volume grew roughly tenfold within six months. I define the product, lead its delivery, and contribute directly to the codebase, from the API to the client applications.
 
 Before payments, I worked as a web designer, design director and front-end engineer. Each role added a craft I still use.
+
+---
+
+### See it on my site
+
+<a href="https://i.am.phant.as/"><img alt="i.am.phant.as: the hero with a particle portrait, and the globe of payment routes from Taipei" src="./assets/site.png" width="100%" /></a>
+
+The full story lives on **[i.am.phant.as](https://i.am.phant.as/)**: a particle portrait that turns to follow your cursor, a globe of payment routes leaving Taipei, the seven products I've worked on at OwlTing, and case studies on how the work was done. Designed and built by me.
+
+<p><a href="https://i.am.phant.as/"><img alt="Visit i.am.phant.as" src="https://img.shields.io/badge/Visit_i.am.phant.as_→-1F6F78?style=for-the-badge" /></a></p>
 
 ---
 
@@ -35,8 +45,8 @@ Leads product across OwlTing's hospitality, travel and payments lines, now focus
 
 | Product | Domain |
 | :-- | :-- |
-| **Harbor Express** | Consumer app: send USDC from your own wallet to a bank account in 80+ countries, or buy USDC with US dollars |
-| **OwlPay Harbor** | Stablecoin payment infrastructure: stablecoin and fiat conversion via API, with Visa Direct, ACH, wire, card and cash rails |
+| [**Harbor Express**](https://harbor-express.owlpay.com/) | Consumer app: send USDC from your own wallet to a bank account in 80+ countries, or buy USDC with US dollars |
+| [**OwlPay Harbor**](https://www.owlting.com/owlpay/harbor) | Stablecoin payment infrastructure: stablecoin and fiat conversion via API, with Visa Direct, ACH, wire, card and cash rails |
 | **OwlPay AML** | Internal compliance platform: shared KYC, KYB and AML checks for every product in the group |
 | **OwlPay Payment** | Cross-border fiat payments with local payout in 41 currencies and real-time FX |
 | **OwlJourney** | Accommodation booking platform for Taiwan's guesthouses and boutique stays |
