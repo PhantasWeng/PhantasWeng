@@ -1,47 +1,30 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-  <img alt="Phantas Weng — Product Owner &amp; Engineer, OwlPay Harbor at OwlTing Group" src="./assets/header-light.svg" width="100%" />
-</picture>
+<a href="https://i.am.phant.as/"><img alt="Phantas Weng — Product Owner &amp; Engineer at OwlTing" src="./assets/header.png" width="100%" /></a>
 
 <p>
-  <a href="https://tw.linkedin.com/in/phantas"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-phantas-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="https://i.am.phant.as/"><img alt="Website" src="https://img.shields.io/badge/Website-i.am.phant.as-24292f?style=flat-square" /></a>
-  <img alt="Location" src="https://img.shields.io/badge/Based_in-Taipei,_Taiwan-24292f?style=flat-square" />
+  <a href="https://i.am.phant.as/"><img alt="Website" src="https://img.shields.io/badge/i.am.phant.as-1F6F78?style=flat-square&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://tw.linkedin.com/in/phantas"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-phantas-1F6F78?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <img alt="Based in Taipei, Taiwan" src="https://img.shields.io/badge/Based_in-Taipei,_Taiwan-43ABAB?style=flat-square" />
 </p>
 
-I'm a **Product Owner and Engineer**. My career started in web and UX design, moved through front-end engineering and design leadership, and for the past eight years I've been at **OwlTing Group**, taking products from discovery and roadmap through to production releases.
+Product owner at [OwlTing](https://www.owlting.com/) in Taipei, leading **OwlPay Harbor** and **Harbor Express** across product direction and engineering. In 2026, Harbor's monthly payment volume grew roughly tenfold within six months. I define the product, lead its delivery, and contribute directly to the codebase, from the API to the client applications.
 
-Today I lead **OwlPay Harbor**, OwlTing's stablecoin payment infrastructure that bridges fiat and stablecoins for cross-border payments. I set the product direction across business, compliance and engineering, assign the work across the engineering team, and write code alongside them, turning regulated money movement into APIs and products that partners and end users can rely on.
+Before payments, I worked as a web designer, design director and front-end engineer. Each role added a craft I still use.
 
 ---
 
 ### What I bring
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <b>Product strategy</b><br/><br/>
-      Roadmaps and prioritisation<br/>
-      Requirements &amp; API specs<br/>
-      Partner and stakeholder alignment<br/>
-      Launch, metrics, iteration
-    </td>
-    <td width="33%" valign="top">
-      <b>Engineering</b><br/><br/>
-      Full-stack TypeScript / JavaScript<br/>
-      Vue, Node.js, Python<br/>
-      AWS and CI/CD pipelines<br/>
-      Internal tooling &amp; automation
-    </td>
-    <td width="33%" valign="top">
-      <b>Design &amp; UX</b><br/><br/>
-      User research and flows<br/>
-      Design systems &amp; UI kits<br/>
-      Prototyping<br/>
-      Visual and brand design
-    </td>
-  </tr>
-</table>
+**Direction across every stakeholder**  
+I align legal, accounting, payment providers, partners and engineering around a single direction, and own the decisions that come out of it. I then lead delivery: breaking the plan into tasks, assigning them across the engineering team, and writing code alongside them.  
+<sub>Compliance by design: one AML layer shared across every OwlPay product, rather than rebuilt for each.</sub>
+
+**Architecture built to integrate**  
+Products are divided into services with a single responsibility each, with business rules centralized on the server and customer decisions expressed as configuration rather than code. New offerings are assembled from components already proven in production.  
+<sub>Harbor Express runs on Harbor's API rather than a separate stack.</sub>
+
+**Engineered for partners**  
+Country rules, payment providers and sales channels sit in interchangeable adapters outside the core, exposed through the same APIs partners use. New partners and payment rails can be added without affecting existing integrations.  
+<sub>Payouts via Visa Direct, ACH, wire, card and cash to close to 70 countries.</sub>
 
 ---
 
@@ -93,20 +76,20 @@ Side projects that start as fixes for my own daily friction, and end up used by 
 ### Toolkit
 
 <p>
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img alt="Vue.js" src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" />
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" />
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" />
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
-  <img alt="Figma" src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" />
-  <img alt="Jira" src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-1F6F78?style=flat-square&logo=typescript&logoColor=white" />
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-1F6F78?style=flat-square&logo=javascript&logoColor=white" />
+  <img alt="Vue.js" src="https://img.shields.io/badge/Vue.js-1F6F78?style=flat-square&logo=vuedotjs&logoColor=white" />
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-1F6F78?style=flat-square&logo=nodedotjs&logoColor=white" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-1F6F78?style=flat-square&logo=python&logoColor=white" />
+  <img alt="AWS" src="https://img.shields.io/badge/AWS-1F6F78?style=flat-square&logo=amazonwebservices&logoColor=white" />
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-1F6F78?style=flat-square&logo=docker&logoColor=white" />
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-1F6F78?style=flat-square&logo=githubactions&logoColor=white" />
+  <img alt="Figma" src="https://img.shields.io/badge/Figma-1F6F78?style=flat-square&logo=figma&logoColor=white" />
+  <img alt="Jira" src="https://img.shields.io/badge/Jira-1F6F78?style=flat-square&logo=jira&logoColor=white" />
 </p>
 
 ---
 
 ### Get in touch
 
-Open to conversations about payments, product leadership and developer tooling. The best way to reach me is [LinkedIn](https://tw.linkedin.com/in/phantas).
+Open to conversations about payments, product leadership and developer tooling. More on [i.am.phant.as](https://i.am.phant.as/); the best way to reach me is [LinkedIn](https://tw.linkedin.com/in/phantas).
