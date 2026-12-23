@@ -16,7 +16,7 @@ Before payments, I worked as a web designer, design director and front-end engin
 
 <a href="https://i.am.phant.as/"><img alt="i.am.phant.as: the hero with a particle portrait, and the globe of payment routes from Taipei" src="./assets/site.png" width="100%" /></a>
 
-More on **[i.am.phant.as](https://i.am.phant.as/)**: the seven products I've worked on at OwlTing, case studies on OwlPay Harbor and Harbor Express, OwlNest and OwlJourney, and my developer tools, plus my experience and side projects.
+More on **[i.am.phant.as](https://i.am.phant.as/)**: the seven products I've worked on at OwlTing, case studies on OwlPay Harbor and Harbor Express, products built for AI agents, OwlNest and OwlJourney, and my developer tools, plus my experience and side projects.
 
 <p><a href="https://i.am.phant.as/"><img alt="Visit i.am.phant.as" src="https://img.shields.io/badge/Visit_i.am.phant.as_→-1F6F78?style=for-the-badge" /></a></p>
 
@@ -35,6 +35,10 @@ Products are divided into services with a single responsibility each, with busin
 **Engineered for partners**  
 Country rules, payment providers and sales channels sit in interchangeable adapters outside the core, exposed through the same APIs partners use. New partners and payment rails can be added without affecting existing integrations.  
 <sub>Payouts via Visa Direct, ACH, wire, card and cash to close to 70 countries.</sub>
+
+**Products agents can use**  
+I design products to be used by AI agents as well as by people. Capabilities are exposed as narrow MCP tools, business rules are written as skills the agent reads before it acts, and access is scoped, read-only where possible, and audited.  
+<sub>The [OwlPay Wallet Pro CLI](https://www.owlting.com/owlp-cli/) is agent-first, and an internal assistant answers colleagues' questions from production systems.</sub>
 
 ---
 
