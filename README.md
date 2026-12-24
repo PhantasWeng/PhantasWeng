@@ -6,7 +6,7 @@
   <img alt="Based in Taipei, Taiwan" src="https://img.shields.io/badge/Based_in-Taipei,_Taiwan-43ABAB?style=flat-square" />
 </p>
 
-Product owner at [OwlTing](https://www.owlting.com/) in Taipei, leading [**OwlPay Harbor**](https://www.owlting.com/owlpay/harbor) and [**Harbor Express**](https://harbor-express.owlpay.com/) across product direction and engineering. In 2026, Harbor's monthly payment volume grew roughly tenfold within six months. I define the product, lead its delivery, and contribute directly to the codebase, from the API to the client applications.
+Product owner at [OwlTing](https://www.owlting.com/) in Taipei, leading [**OwlPay Harbor**](https://www.owlting.com/owlpay/harbor) and [**Harbor Express**](https://harbor-express.owlpay.com/) across product direction and engineering. Between March and November 2026, Harbor's monthly payment volume grew about 25 times. I define the product, lead its delivery, and contribute directly to the codebase, from the API to the client applications.
 
 Before payments, I worked as a web designer, design director and front-end engineer. Each role added a craft I still use.
 
